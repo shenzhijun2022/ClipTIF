@@ -1,0 +1,13 @@
+TIF文件批量裁剪工具
+Copyright (c) 2024 沈志军
+
+本软件基于以下开源项目构建：
+- GDAL/GEOS/PROJ (MIT/X11 License)
+- rasterio (BSD 3-Clause License)
+- geopandas (BSD 3-Clause License)
+- fiona (BSD 3-Clause License)
+- NumPy (BSD License)
+- Python (PSF License)
+- PyInstaller (GPL License)
+
+感谢这些优秀的开源项目的贡献者。
